@@ -1,3 +1,5 @@
+> This repository is archived as of 21 Dec 2026. This experimental format has been superseded by improvements to the official DTCG format in v1.0.
+
 # @lapidist/dsr
 
 **Design System Runtime** — a long-lived kernel process that holds the complete design system graph in memory and exposes it over a typed IPC interface.
